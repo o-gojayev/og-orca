@@ -2,22 +2,28 @@
   <img src="profile/header.svg" alt="Orca · @og-orca" width="768">
 </p>
 
-## SE · Cybersecurity enthusiast
+Hi, I’m Orca.
 
-I’m studying **Security and Continuity of IT**. I build desktop tools and native apps.
+I study Security and Continuity of IT at university. I write Rust and C#, plus TypeScript and Swift, and I spend a lot of my free time fixing bugs in open-source developer tools. I’m into security, so some of those fixes are hardening work.
 
-**Organization:** [Orcaflow Tech](https://github.com/orcaflowtech)
+### What I work on
 
-### Projects
-
-**[Oryn](https://github.com/og-orca/Oryn)** — a keyboard-driven, dual-pane file manager for macOS, Windows, and Linux.
+* [Oryn](https://github.com/og-orca/Oryn) — keyboard-driven, dual-pane file manager for macOS, Windows and Linux, written in Rust
+* [local-mcp](https://github.com/og-orca/local-mcp) — small headless MCP server in Rust
+* [motion-designer](https://github.com/og-orca/motion-designer) — turns real app screens into launch videos cut to music
+* [notion-sync](https://github.com/og-orca/notion-sync) — syncs Obsidian vaults with Notion, links and attachments included
 
 <a href="https://github.com/og-orca/Oryn"><img src="profile/oryn.webp" alt="Oryn’s two file panes, with files selected for a transfer" width="768"></a>
 
-- **[motion-designer](https://github.com/og-orca/motion-designer)** — turns real app screens into launch videos cut to music.
-- **[notion-sync](https://github.com/og-orca/notion-sync)** — syncs Obsidian vaults with Notion, including links and attachments.
+### Where I contribute
 
-### GitHub activity
+* [uutils/coreutils](https://github.com/uutils/coreutils/pulls?q=is%3Apr+author%3Aog-orca) — `ls --block-size` parsing, `tr --help` docs
+* [lomi](https://github.com/lomi-dev/lomi/pulls?q=is%3Apr+author%3Aog-orca) — macOS trash shortcut, titlebar controls when zoomed
+* [Orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Aog-orca) — account list and workspace fixes
+* [t3code](https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+author%3Aog-orca) — tailnet hostname checks, no redirects on OTLP export, redacted proxy URLs
+* [oxc](https://github.com/oxc-project/oxc/pulls?q=is%3Apr+author%3Aog-orca) — fixes to `unicorn` lint rules
+* [Tauri](https://github.com/tauri-apps/tauri/pulls?q=is%3Apr+author%3Aog-orca) — `tauri add` and desktop-only or mobile-only plugins
+* [AFFiNE](https://github.com/toeverything/AFFiNE/pulls?q=is%3Apr+author%3Aog-orca) — numbered lists in edgeless notes
 
 <p>
   <picture>
