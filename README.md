@@ -19,12 +19,12 @@ I study Security and Continuity of IT at university. I write Rust and C#, plus T
 
 I send pull requests to open-source projects. The main ones:
 
-* [uutils/coreutils](https://github.com/uutils/coreutils/pulls?q=is%3Apr+author%3Aog-orca) — `ls --block-size` parsing, `tr --help` docs
-* [lomi](https://github.com/lomi-dev/lomi/pulls?q=is%3Apr+author%3Aog-orca) — macOS trash shortcut, titlebar controls when zoomed
-* [Orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Aog-orca) — account list and workspace fixes
-* [oxc](https://github.com/oxc-project/oxc/pulls?q=is%3Apr+author%3Aog-orca) — fixes to `unicorn` lint rules
-* [Tauri](https://github.com/tauri-apps/tauri/pulls?q=is%3Apr+author%3Aog-orca) — `tauri add` and desktop-only or mobile-only plugins
-* [AFFiNE](https://github.com/toeverything/AFFiNE/pulls?q=is%3Apr+author%3Aog-orca) — numbered lists in edgeless notes
+* [Orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Aog-orca)
+* [uutils/coreutils](https://github.com/uutils/coreutils/pulls?q=is%3Apr+author%3Aog-orca)
+* [lomi](https://github.com/lomi-dev/lomi/pulls?q=is%3Apr+author%3Aog-orca)
+* [oxc](https://github.com/oxc-project/oxc/pulls?q=is%3Apr+author%3Aog-orca)
+* [Tauri](https://github.com/tauri-apps/tauri/pulls?q=is%3Apr+author%3Aog-orca)
+* [AFFiNE](https://github.com/toeverything/AFFiNE/pulls?q=is%3Apr+author%3Aog-orca)
 
 <details>
 <summary>More repos</summary>
